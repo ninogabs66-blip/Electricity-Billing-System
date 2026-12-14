@@ -12,11 +12,7 @@ class CustomerForm(forms.ModelForm):
             "address",
             "contact_number",
             "email",
-            "is_active",
         ]
-        labels = {
-            "is_active": "Is active",
-        }
         widgets = {
             "account_number": forms.TextInput(
                 attrs={"placeholder": "e.g. ACC-001"}
@@ -36,7 +32,6 @@ class CustomerForm(forms.ModelForm):
             "email": forms.EmailInput(
                 attrs={"placeholder": "Optional"}
             ),
-            "is_active": forms.CheckboxInput(),
         }
 
 
